@@ -47,3 +47,6 @@ See [tech-stack.md](tech-stack.md) for the full breakdown, including detailed AW
 ---
 
 > "Build systems that are simple to operate, easy to scale, and enjoyable to maintain."
+
+---
+test mini pc signing key
