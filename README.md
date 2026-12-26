@@ -32,6 +32,7 @@ See [tech-stack.md](tech-stack.md) for the full breakdown, including detailed AW
 
 ## 🗂 Projects
 
+- [AI & Social Science Prediction League: Forecasting RCT Results](projects/ai-social-science-prediction-league.md) — in progress: forecasting the effects of 300+ upcoming social science RCTs from their pre-analysis plans, on [DrivenData](https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/)
 - [DOE GEMS Prize Challenge: Geologic Fault Mapping](projects/gems-challenge.md) — currently 2nd place (pending finalization) on the [public leaderboard](https://www.drivendata.org/competitions/306/competition-doe-gems/leaderboard/), mapping geologic faults with a U-Net for geothermal and critical-mineral exploration
 - [ASTC Travel Passport Museum Map](projects/asct-map.md) — parsed a 53-page PDF museum directory into clean, geocoded data and mapped it with Streamlit + Folium
 - [Conduit Power SCADA System on AWS](projects/power-scada.md) — led the AWS side of launching the first cloud-hosted SCADA system for renewable power plants in North America
